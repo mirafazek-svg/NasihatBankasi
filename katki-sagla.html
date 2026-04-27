@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mirasa Katıl | Köklerden Göklere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="wrapper navbar-inner">
+      <a href="./index.html" class="logo">Köklerden Göklere</a>
+      <div class="nav-links">
+        <a href="./nasihatler.html">📜 Nasihatler</a>
+        <a href="./galeri.html">🖼️ Sergi</a>
+        <a href="./quiz.html">🧠 Quiz</a>
+        <a href="./katki-sagla.html" class="active">🖋️ Mirasa Katıl</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="section-padding" style="text-align: center;">
+    <div class="wrapper">
+      <h1>Kültürel Belleğe Katkı Sağlayın</h1>
+      <p style="max-width: 700px; margin: 0 auto;">Büyüklerinizden dinlediğiniz, nesiller boyu aktarılacak kıymetli anılarınızı ve nasihatleri müzemizin dijital arşivine ekleyin.</p>
+    </div>
+  </header>
+
+  <main class="section-padding" style="padding-top: 0;">
+    <div class="wrapper">
+      <div class="ugc-container">
+        <form id="katki-form" class="katki-form">
+          <div class="form-group">
+            <label for="isimYas">Büyüğümüzün Adı ve Yaşı</label>
+            <input type="text" id="isimYas" name="isimYas" class="form-input" placeholder="Örn: Ayşe Nine (85)" required>
+          </div>
+          <div class="form-group">
+            <label for="baslik">Konu Başlığı</label>
+            <input type="text" id="baslik" name="baslik" class="form-input" placeholder="Örn: Sabrın Meyvesi" required>
+          </div>
+          <div class="form-group">
+            <label for="metin">Nasihat / Anı</label>
+            <textarea id="metin" name="metin" class="form-textarea" placeholder="Bize anlatın..." required></textarea>
+          </div>
+          <div class="form-group file-upload-group">
+            <input type="file" id="user-photo" accept="image/*" class="form-file-input">
+            <label for="user-photo" class="file-upload-label" id="file-upload-lbl">📷 Fotoğraf Seç (İsteğe Bağlı)</label>
+          </div>
+          <button type="submit" class="btn-submit">Arşive Ekle</button>
+        </form>
+        <div id="success-msg" class="success-message">
+          Teşekkürler, anınız kültürel belleğimize eklendi. "Nasihatler" sayfasında görüntülenebilirsiniz.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer wrapper">
+    <p>TÜBİTAK Proje 18 - Kültür Bakanlığı Dijital Arşiv Standartları &copy; 2026</p>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>

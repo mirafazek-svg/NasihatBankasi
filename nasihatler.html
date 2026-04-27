@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasihat Koleksiyonu | Köklerden Göklere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="wrapper navbar-inner">
+      <a href="./index.html" class="logo">Köklerden Göklere</a>
+      <div class="nav-links">
+        <a href="./nasihatler.html" class="active">📜 Nasihatler</a>
+        <a href="./galeri.html">🖼️ Sergi</a>
+        <a href="./quiz.html">🧠 Quiz</a>
+        <a href="./katki-sagla.html">🖋️ Mirasa Katıl</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="section-padding" style="text-align: center;">
+    <div class="wrapper">
+      <h1>Nasihat Koleksiyonu</h1>
+      <p style="max-width: 700px; margin: 0 auto;">12 parçalık kültürel bellek arşivimiz. İncelemek, metinleri okumak veya dinlemek için müze kartlarına tıklayınız.</p>
+    </div>
+  </header>
+
+  <main class="section-padding" style="padding-top: 0;">
+    <div class="wrapper">
+      <div class="grid-3" id="cards-container">
+        <!-- JS iterates nasihatData and fills this -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Tam Ekran Modal (Bilgi Paneli) -->
+  <div class="modal-overlay" id="nasihat-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <div id="modal-body" style="text-align: center;">
+        <!-- JS Injections -->
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer wrapper">
+    <p>TÜBİTAK Proje 18 - Kültür Bakanlığı Dijital Arşiv Standartları &copy; 2026</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./data.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>

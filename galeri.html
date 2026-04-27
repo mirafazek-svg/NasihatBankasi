@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Görsel Sergi | Köklerden Göklere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="wrapper navbar-inner">
+      <a href="./index.html" class="logo">Köklerden Göklere</a>
+      <div class="nav-links">
+        <a href="./nasihatler.html">📜 Nasihatler</a>
+        <a href="./galeri.html" class="active">🖼️ Sergi</a>
+        <a href="./quiz.html">🧠 Quiz</a>
+        <a href="./katki-sagla.html">🖋️ Mirasa Katıl</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="section-padding" style="text-align: center;">
+    <div class="wrapper">
+      <h1>Müze Görsel Arşivi</h1>
+      <p style="max-width: 700px; margin: 0 auto;">Nostalji ve gerçekliğin buluştuğu yüksek çözünürlüklü eserler. Büyütmek için fotoğraflara tıklayınız.</p>
+    </div>
+  </header>
+
+  <main class="section-padding" style="padding-top: 0;">
+    <div class="wrapper">
+      <div class="grid-3" id="gallery-container">
+        <!-- JS iterates unique images from data.js -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Lightbox Overlay -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button id="lb-close">&times;</button>
+    
+    <div class="lightbox-controls">
+      <button id="lb-prev">&#10094;</button>
+      <div class="lightbox-img-wrapper">
+        <img src="" alt="Müze Görseli" id="lb-img" class="lightbox-img">
+      </div>
+      <button id="lb-next">&#10095;</button>
+    </div>
+  </div>
+
+  <footer class="footer wrapper">
+    <p>TÜBİTAK Proje 18 - Kültür Bakanlığı Dijital Arşiv Standartları &copy; 2026</p>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
